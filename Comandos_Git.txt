@@ -1,0 +1,7 @@
+• git init: Inicializa un repositorio en la carpeta actual
+• git add .: Agrega todos los cambios al staging area
+• git commit -m 'msg': Guarda una instantánea con un mensaje descriptivo
+• git push origin main: Sube los commits al repositorio remoto (GitHub)
+• git pull: Descarga los últimos cambios del remoto
+• git branch nombre: Crea una nueva rama 
+• git merge nombre: Fusiona una rama con la rama actual
